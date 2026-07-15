@@ -218,7 +218,7 @@ function Employees() {
       });
   };
 
-  console.log("Filter data", filterData);
+  console.log("Filter data", filterData)
 
   useEffect(() => {
     loadEmployee();
